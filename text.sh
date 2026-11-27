@@ -54,6 +54,7 @@ python3 -c "import sys; print(sys.stdin.read().title())" <<< "$text"
             output=$(
 python3 -c "import sys; print(sys.stdin.read()[::-1])" <<< "$text"
                     )
+            ;;
 
         6)
             echo "exit."
